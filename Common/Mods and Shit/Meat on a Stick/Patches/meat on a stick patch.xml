@@ -1,11 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <!-- Meat on a Stick + Expansion add 16 near-identical Campfire bills (meat, veg, morsel of meat,
-       meat and veg blend, fish, fruit, mushroom, plain stick - each as a single/x4 pair). Consolidate
-       them into two: "cook food on a stick" and "cook food on a stick x4", which accept any raw meat,
-       produce or fish and mix freely. The original RecipeDefs/ThingDefs are left in place (only
-       stripped from the Campfire's recipeUsers) so existing saves and cooked meals stay valid. -->
+  <!-- Replaces the 16 Campfire stick bills with two that take any raw food; the original defs stay so saves keep working -->
 
   <Operation Class="PatchOperationRemove">
     <xpath>Defs/RecipeDef[defName="CookMeatOnAStick"]/recipeUsers/li[.="Campfire"]</xpath>
@@ -51,15 +47,7 @@
   </Operation>
   <!-- moas_CookStick and moas_CookStick4 are removed outright by the Meat On A Stick Expansion folder's patch -->
 
-  <!-- None of the 8 original meal items (base "meat" plus the Expansion's 7 typed variants) can be
-       cooked anymore, so they're just clutter as separate stockpile/bill filter checkboxes now. None
-       of them declare thingCategories directly - it's inherited from their parent chain - so there's
-       no existing node for PatchOperationRemove to target. Adding an empty override isn't enough
-       either: without Inherit="False", XmlInheritance's merge only touches a field when the child
-       actually specifies content, so a genuinely empty <thingCategories> gets treated as "child didn't
-       say anything" and the parent's populated list passes through untouched. Inherit="False" forces
-       a real replace. The ThingDefs themselves are untouched, so any already-cooked instances a save
-       might have stay valid. -->
+  <!-- Hides the uncookable originals from filters; Inherit="False" because an empty list would inherit the parent's -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="MeatOnAStick"]</xpath>
     <value><thingCategories Inherit="False"></thingCategories></value>
@@ -93,11 +81,7 @@
     <value><thingCategories Inherit="False"></thingCategories></value>
   </Operation>
 
-  <!-- Universal "food on a stick" meal, built on MealCooked so its food-kind flags follow whatever
-       ingredients were actually used (same base the Expansion's own "blend" item uses). Naming
-       ("Roasted venison", "Roasted potato", etc) comes from the base mod's per-instance NameGen comp.
-       The icon is picked per-instance by Graphic_FoodOnAStickVariant (Source/MOAS_FoodOnAStickGraphic)
-       from the Expansion's own per-type textures, based on what was actually cooked into it. -->
+  <!-- Built on MealCooked so its food kind follows the ingredients used -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs</xpath>
     <value>
@@ -126,7 +110,7 @@
     </value>
   </Operation>
 
-  <!-- No research gate: available immediately, same as the original Meat on a Stick recipes were. -->
+  <!-- No research gate, like the original recipes -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs</xpath>
     <value>

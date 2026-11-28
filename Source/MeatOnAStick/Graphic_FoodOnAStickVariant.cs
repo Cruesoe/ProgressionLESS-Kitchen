@@ -4,11 +4,7 @@ using Verse;
 
 namespace ProgressionKitchen.MeatOnAStick
 {
-    // Picks which of the Expansion's per-type textures to show on the consolidated
-    // "food on a stick" item, based on what was actually cooked into it, so none of
-    // the bundled art goes unused. Reuses Graphic_StackCount's rendering/atlas plumbing
-    // (including its own "_a"/"_b" random-variant convention per slot) and only
-    // overrides which slot gets picked.
+    // Picks the Expansion's per-type texture from what was cooked into the item
     public class Graphic_FoodOnAStickVariant : Graphic_StackCount
     {
         private static readonly string[] SubPaths =
@@ -30,9 +26,7 @@ namespace ProgressionKitchen.MeatOnAStick
         private const int IndexVeg = 5;
         private const int IndexMeatless = 6;
 
-        // Vanilla items whose only "fruit" signal is that they were carved out of the
-        // Expansion's own veg recipe by defName, not by category or foodType - mirror
-        // that same defName check here instead of guessing at a category hierarchy.
+        // Items the Expansion's veg recipe counts as fruit by defName
         private static readonly HashSet<string> FruitThingDefNames = new HashSet<string> { "RawAgave", "RawBerries" };
 
         private static ThingCategoryDef fishCategory;

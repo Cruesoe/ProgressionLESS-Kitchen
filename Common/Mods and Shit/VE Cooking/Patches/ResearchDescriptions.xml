@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Meal tier descriptions include the bakes and desserts they unlock with Vanilla Cooking Expanded -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_FueledStove"]/description</xpath>
     <value>
