@@ -6,7 +6,7 @@
 		<defName>Ferny_ButcherTable</defName>
 		<label>Butcher table</label>
 		<description>Construct a heavy table for butchering dead creatures into pieces of raw meat for meal preparation.</description>
-		<baseCost>500</baseCost>
+		<baseCost>300</baseCost>
 		<tab>Main</tab>
 		<techLevel>Neolithic</techLevel>
 		<researchViewX>10.00</researchViewX>
@@ -23,7 +23,7 @@
 		<defName>Ferny_FueledStove</defName>
 		<label>Fueled stove</label>
 		<description>Learn to build a simple cooking station that can be fueled with wood or other materials to cook meals.</description>
-		<baseCost>500</baseCost>
+		<baseCost>300</baseCost>
 		<tab>Main</tab>
 		<techLevel>Neolithic</techLevel>
 		<researchViewX>10.00</researchViewX>
