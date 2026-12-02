@@ -1,14 +1,25 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-  <Operation Class="PatchOperationAdd">
-    <success>Always</success>
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/ResearchProjectDef[defName="VCE_StewCooking"]/prerequisites</xpath>
-    <value>
-    <prerequisites>
-      <li>Ferny_FueledStove</li>
-    </prerequisites>
-    </value>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="VCE_StewCooking"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_LavishMeals</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ResearchProjectDef[defName="VCE_StewCooking"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ResearchProjectDef[defName="VCE_StewCooking"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Ferny_LavishMeals</li>
+          </prerequisites>
+        </value>
+      </match>
+    </nomatch>
   </Operation>
 
 </Patch>

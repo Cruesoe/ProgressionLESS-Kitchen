@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-	<!-- Butcher's block progression -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>/Defs/ThingDef[defName="DankPyon_ButchersBlock"]</xpath>
 		<value>

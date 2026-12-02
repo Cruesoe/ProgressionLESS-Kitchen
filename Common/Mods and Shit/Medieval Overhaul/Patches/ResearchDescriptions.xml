@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
 
-  <!-- Simple meals description includes the flour and sugar milling it unlocks with Medieval Overhaul -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ResearchProjectDef[defName="Ferny_SimpleMeals"]/description</xpath>
     <value>

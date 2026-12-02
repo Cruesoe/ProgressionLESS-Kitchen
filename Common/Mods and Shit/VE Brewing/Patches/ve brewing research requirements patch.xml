@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites/li[text()="Brewing"]</xpath>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_LavishMeals</li>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationConditional">
+      <xpath>Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ResearchProjectDef[defName="VBE_LiquorBrewing"]</xpath>
+        <value>
+          <prerequisites>
+            <li>Ferny_LavishMeals</li>
+          </prerequisites>
+        </value>
+      </match>
+    </nomatch>
+  </Operation>
+
+</Patch>
