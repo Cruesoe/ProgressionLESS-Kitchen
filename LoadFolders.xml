@@ -34,6 +34,8 @@
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaexpanded.vbrewecandt">Common/Mods and Shit/VBE CAT</li>
     <li IfModActive="VanillaExpanded.VCookEHaute">Common/Mods and Shit/VCE Haute</li>
+    <li IfModActive="VanillaExpanded.VCookEBakery">Common/Mods and Shit/VCE Bakery</li>
+    <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Map Vehicles Ocean Expansion</li>
     <!-- <li IfModActive="erin.cottagecollection">Common/Mods and Shit/Erin Cottage Collection</li> -->
     <li IfModActive="vanillaexpanded.vplantsemore">Common/Mods and Shit/VPE More Plants</li>
     <li IfModActiveAll="vanillaexpanded.vcooke,VanillaExpanded.VPlantsE">Common/Mods and Shit/VCE + VPE</li>
@@ -76,6 +78,8 @@
     <li IfModActive="OskarPotocki.VFE.Medieval2">Common/Mods and Shit/VFE Medieval 2</li>
     <li IfModActive="vanillaexpanded.vbrewecandt">Common/Mods and Shit/VBE CAT</li>
     <li IfModActive="VanillaExpanded.VCookEHaute">Common/Mods and Shit/VCE Haute</li>
+    <li IfModActive="VanillaExpanded.VCookEBakery">Common/Mods and Shit/VCE Bakery</li>
+    <li IfModActive="OELS.MapVehicles.OceanExpansion">Common/Mods and Shit/Map Vehicles Ocean Expansion</li>
     <!-- <li IfModActive="erin.cottagecollection">Common/Mods and Shit/Erin Cottage Collection</li> -->
     <li IfModActive="vanillaexpanded.vplantsemore">Common/Mods and Shit/VPE More Plants</li>
     <li IfModActiveAll="vanillaexpanded.vcooke,VanillaExpanded.VPlantsE">Common/Mods and Shit/VCE + VPE</li>

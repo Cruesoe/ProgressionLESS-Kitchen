@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]/label</xpath>
+    <value>
+      <label>sea ammonia curing</label>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]/prerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]/prerequisites</xpath>
+      <value>
+        <prerequisites>
+          <li>Ferny_FueledStove</li>
+        </prerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]</xpath>
+      <value>
+        <prerequisites>
+          <li>Ferny_FueledStove</li>
+        </prerequisites>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]/generalRules/rulesStrings/li[starts-with(text(), "subject-&gt;")]</xpath>
+    <value>
+      <li>subject-&gt;sea ammonia curing</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ResearchProjectDef[defName="MVO_PrepMeat"]/generalRules/rulesStrings/li[starts-with(text(), "subject_gerund-&gt;")]</xpath>
+    <value>
+      <li>subject_gerund-&gt;curing ammonia-rich marine meats</li>
+    </value>
+  </Operation>
+
+</Patch>
