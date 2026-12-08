@@ -36,7 +36,7 @@ Keeps all of the original's mod support:
 [*]Vanilla Plants Expanded and More Plants.
 [*]Vanilla Factions Expanded: Tribals, Classical, Medieval 2 and Production.
 [*]Medieval Overhaul and House Roxmont.
-[*]Appliances Expanded and Vanilla Chemfuel Expanded.
+[*]Appliances Expanded (or its Continued version) and Vanilla Chemfuel Expanded.
 [*]Vanilla Helixien Gas Expanded and Helixien Gas Production.
 [*]Industrial Hardleather Concrete and Cheese.
 [*]Stoneborn Delights, Keshig, Dark Ages Beasts and Monsters, and Mythic Ages Megafauna Bestiary.
