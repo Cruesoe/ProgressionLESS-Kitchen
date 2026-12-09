@@ -16,8 +16,8 @@
     <li IfModActive="vanillaexpanded.vcookesushi">Common/Mods and Shit/VCE Sushi</li>
     <li IfModActive="vanillaexpanded.vbrewe">Common/Mods and Shit/VE Brewing</li>
     <li IfModActive="vanillaexpanded.vcooke">Common/Mods and Shit/VE Cooking</li>
-    <li IfModActiveAll="scpchemfuel.appliances,VanillaExpanded.VChemfuelE">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded</li>
-    <li IfModActiveAll="scpchemfuel.appliances,VanillaExpanded.VChemfuelE,vanillaexpanded.vfeproduction">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded + VFE Production</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="VanillaExpanded.VChemfuelE">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="VanillaExpanded.VChemfuelE,vanillaexpanded.vfeproduction">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded + VFE Production</li>
     <li IfModActiveAll="talias.VFEHardleatherConcrete,vanillaexpanded.vcooke,dankpyon.medieval.overhaul">Common/Mods and Shit/Industrial Hardleather Concrete and Cheese</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="vanillaexpanded.vfeproduction">Common/Mods and Shit/VFE Production</li>
@@ -57,8 +57,8 @@
     <li IfModActive="vanillaexpanded.vcookesushi">Common/Mods and Shit/VCE Sushi</li>
     <li IfModActive="vanillaexpanded.vbrewe">Common/Mods and Shit/VE Brewing</li>
     <li IfModActive="vanillaexpanded.vcooke">Common/Mods and Shit/VE Cooking</li>
-    <li IfModActiveAll="scpchemfuel.appliances,VanillaExpanded.VChemfuelE">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded</li>
-    <li IfModActiveAll="scpchemfuel.appliances,VanillaExpanded.VChemfuelE,vanillaexpanded.vfeproduction">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded + VFE Production</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="VanillaExpanded.VChemfuelE">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded</li>
+    <li IfModActive="scpchemfuel.appliances,huxsby.chemfuelappliances" IfModActiveAll="VanillaExpanded.VChemfuelE,vanillaexpanded.vfeproduction">Common/Mods and Shit/Appliances Expanded + Vanilla Chemfuel Expanded + VFE Production</li>
     <li IfModActiveAll="talias.VFEHardleatherConcrete,vanillaexpanded.vcooke,dankpyon.medieval.overhaul">Common/Mods and Shit/Industrial Hardleather Concrete and Cheese</li>
     <li IfModActive="oskarpotocki.vfe.classical">Common/Mods and Shit/VFE Classical</li>
     <li IfModActive="vanillaexpanded.vfeproduction">Common/Mods and Shit/VFE Production</li>
