@@ -10,7 +10,7 @@
 [/list]
 
 [h2]Why "LESS"?[/h2]
-Progression: Kitchen adds up to [b]47 research projects[/b] depending on your food mods. This fork cuts that to [b]at most 7[/b], and keeps ferny's meal tiers:
+Progression: Kitchen adds up to [b]54 research projects[/b] depending on your food mods. This fork cuts that to [b]at most 7[/b], and keeps ferny's meal tiers:
 [list]
 [*][b]Simple meals[/b], [b]Fueled stove[/b], [b]Fine meals[/b], [b]Lavish meals[/b] and [b]Butcher table[/b] (Neolithic).
 [*][b]Gourmet meals[/b] (Neolithic, with Vanilla Cooking Expanded).

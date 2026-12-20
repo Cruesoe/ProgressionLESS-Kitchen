@@ -10,6 +10,7 @@
     <li IfModActiveAll="ponpeco.ponpecopajamas,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Ponpeco Pajamas + VFE Tribals</li>
     <li IfModActiveAll="Papito.MedicinesPlus.AT,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Medicines Plus + VFE Tribals</li>
     <li IfModActive="det.sbdelights">Common/Mods and Shit/Stoneborn Delights</li>
+    <li IfModActiveAll="badoaks.MeatOnAStick.expansion,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Meat on a Stick Expansion + VFE Tribals</li>
     <li IfModActiveAll="badoaks.MeatOnAStick,badoaks.MeatOnAStick.expansion">Common/Mods and Shit/Meat on a Stick</li>
     <li IfModActiveAll="badoaks.MeatOnAStick,badoaks.MeatOnAStick.expansion">1.6/Mods and Shit/Meat on a Stick</li>
     <li IfModActive="vanillaexpanded.vcookestews">Common/Mods and Shit/VCE Stews</li>
@@ -51,6 +52,7 @@
     <li IfModActiveAll="ponpeco.ponpecopajamas,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Ponpeco Pajamas + VFE Tribals</li>
     <li IfModActiveAll="Papito.MedicinesPlus.AT,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Medicines Plus + VFE Tribals</li>
     <li IfModActive="det.sbdelights">Common/Mods and Shit/Stoneborn Delights</li>
+    <li IfModActiveAll="badoaks.MeatOnAStick.expansion,OskarPotocki.VFE.Tribals">Common/Mods and Shit/Meat on a Stick Expansion + VFE Tribals</li>
     <li IfModActiveAll="badoaks.MeatOnAStick,badoaks.MeatOnAStick.expansion">Common/Mods and Shit/Meat on a Stick</li>
     <li IfModActiveAll="badoaks.MeatOnAStick,badoaks.MeatOnAStick.expansion">1.7/Mods and Shit/Meat on a Stick</li>
     <li IfModActive="vanillaexpanded.vcookestews">Common/Mods and Shit/VCE Stews</li>

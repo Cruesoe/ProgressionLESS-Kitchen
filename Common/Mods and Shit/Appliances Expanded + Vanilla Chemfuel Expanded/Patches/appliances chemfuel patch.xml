@@ -19,4 +19,22 @@
     </nomatch>
   </Operation>
 
+  <!-- Progression Core adds Electricity to the stove before Kitchen loads. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="CE_ChemfuelStove"]/researchPrerequisites[li="Ferny_ChemfuelStove" and li="Electricity"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="Ferny_ChemfuelStove"]/prerequisites</xpath>
+          <value>
+            <li>Electricity</li>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="CE_ChemfuelStove"]/researchPrerequisites/li[.="Electricity"]</xpath>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
 </Patch>

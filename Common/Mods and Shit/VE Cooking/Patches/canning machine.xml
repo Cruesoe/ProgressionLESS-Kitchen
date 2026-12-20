@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Canning already requires Electricity. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="VCE_Canning"]/prerequisites[li="Electricity"]</xpath>
+    <match Class="PatchOperationRemove">
+      <success>Always</success>
+      <xpath>Defs/ThingDef[defName="VCE_CanningMachine"]/researchPrerequisites[li="VCE_Canning"]/li[.="Electricity"]</xpath>
+    </match>
+  </Operation>
+</Patch>

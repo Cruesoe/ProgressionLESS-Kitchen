@@ -110,7 +110,7 @@
     </value>
   </Operation>
 
-  <!-- No research gate, like the original recipes -->
+  <!-- No research gate without VFE Tribals; with it, the Meat on a Stick Expansion + VFE Tribals folder adds Fire -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs</xpath>
     <value>

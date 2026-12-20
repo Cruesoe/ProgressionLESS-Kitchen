@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/RecipeDef[defName="chrisb_Craft_moas_sticks" or defName="CookFoodOnAStick" or defName="CookFoodOnAStick4" or defName="CookMeatOnAStick" or defName="CookMeatOnAStickBulk" or defName="CookVegOnAStick" or defName="CookVegOnAStick4" or defName="CookLittleMeatOnAStick" or defName="CookLittleMeatOnAStick4" or defName="CookBlendedMeatOnAStick" or defName="CookBlendedMeatOnAStick4" or defName="CookFishOnAStick" or defName="CookFishOnAStick4" or defName="CookFruitOnAStick" or defName="CookFruitOnAStick4" or defName="CookFungusOnAStick" or defName="CookFungusOnAStick4" or defName="moas_CookStick" or defName="moas_CookStick4"]</xpath>
+    <value>
+      <researchPrerequisite>VFET_Fire</researchPrerequisite>
+    </value>
+  </Operation>
+
+</Patch>
